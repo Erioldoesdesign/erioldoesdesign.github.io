@@ -1,7 +1,7 @@
 ---
 title: "Gender Identity in messenger brands. Why what you say and don't say with your brand defines who gets privacy and safety"
 date: 2026-10-08
-slug: "session-gender"
+slug: "secure-messaging-gender"
 description: "Portfolio page for Session Brand ID"
 keywords: ["Privacy", "Security", "UI", "UX", "User Research", "Communications", "Messengers", "Design System", " Visual Design",]
 draft: false
