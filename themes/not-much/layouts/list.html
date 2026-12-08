@@ -7,16 +7,32 @@
     {{ .Content }}
     {{ $paginator := .Paginate (where .Data.Pages "Type" "posts") }}
     {{ range $paginator.Pages }}
+  
     <div class="row mb-3">
       {{ $dateMachine := .Date | time.Format "2006-01-02T15:04:05-07:00" }}
       {{ $dateHuman := .Date | time.Format ":date_long" }}
       <time class="small" datetime="{{ $dateMachine }}">{{ $dateHuman }}</time>
+    
+
       <h2 class="h5 list-post-title"><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></h2>
       {{ if .Site.Params.showPostsSummary }}
       <p class="small opacity-75 post-summary">
         {{ .Summary }}
       </p>
       {{ end }}
+
+                {{ $image := .Params.thumbnail }}
+      {{ if not $image }}
+        {{ with findRESubmatch `!\[[^\]]*\]\(\s*([^)\s]+)` .RawContent 1 }}
+          {{ $image = index . 0 1 }}
+        {{ end }}
+      {{ end }}
+      {{ with $image }}
+      <div class="mb-2">
+        <img src="{{ . }}" alt="" style="width: 100%; aspect-ratio: 950 / 400; object-fit: cover;">
+      </div>
+      {{ end }}
+      
     </div>
     {{ end }}
     {{ $paginator := .Paginator }}

@@ -1,0 +1,53 @@
+{{ define "main" }}
+  <div class="container pt-5">
+    <!-- <h1>{{ .Title }}</h1> -->
+    <div class="row mt-5 pt-5">
+      {{ partial "menu.html" (dict "menuID" "main" "page" .) }}
+    </div>
+    {{ .Content }}
+    {{ $paginator := .Paginate (where .Data.Pages "Type" "posts") }}
+    {{ range $paginator.Pages }}
+    <div class="row mb-4">
+      {{/* Use "thumbnail" from the post's front matter, otherwise the first image in the post */}}
+      {{ $image := .Params.thumbnail }}
+      {{ if not $image }}
+        {{ with findRESubmatch `!\[[^\]]*\]\(\s*([^)\s]+)` .RawContent 1 }}
+          {{ $image = index . 0 1 }}
+        {{ end }}
+      {{ end }}
+      {{ with $image }}
+      <div class="mb-2">
+        <img src="{{ . }}" alt="" loading="lazy"
+             style="width: 100%; aspect-ratio: 950 / 400; object-fit: cover;">
+      </div>
+      {{ end }}
+      {{ $dateMachine := .Date | time.Format "2006-01-02T15:04:05-07:00" }}
+      {{ $dateHuman := .Date | time.Format ":date_long" }}
+      <time class="small" datetime="{{ $dateMachine }}">{{ $dateHuman }}</time>
+      <h2 class="h5 list-post-title"><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></h2>
+      {{ if .Site.Params.showPostsSummary }}
+      <p class="small opacity-75 post-summary">
+        {{ .Summary }}
+      </p>
+      {{ end }}
+    </div>
+    {{ end }}
+    {{ $paginator := .Paginator }}
+    {{ if gt $paginator.TotalPages 1 }}
+    <nav aria-label="breadcrumb">
+      <ol class="breadcrumb">
+        {{ if $paginator.HasPrev }}
+        <li class="breadcrumb-item">
+          <a href="{{ $paginator.Prev.URL }}">← {{T "back" }}</a>
+        </li>
+        {{ end }}
+        {{ if $paginator.HasNext }}
+        <li class="breadcrumb-item">
+          <a href="{{ $paginator.Next.URL }}">{{ T "next" }} →</a>
+        </li>
+        {{ end }}
+      </ol>
+    </nav>
+    {{ end }}
+  </div>
+{{ end }}
