@@ -26,7 +26,7 @@ I was previously...
 
 Before then I worked across mobile apps, ecommerce platforms, web services/platforms and freelance since 2008.
 
-You can take a look at my Resume here in [(quick) Zine form](https://github.com/Erioldoesdesign/erioldoesdesign.github.io/blob/main/images/Zine%20version%202.png) and also [PDF form.](https://github.com/Erioldoesdesign/erioldoesdesign.github.io/blob/main/images/CV-2026.pdf)
+You can take a look at my Resume here in [(quick) Zine form](https://github.com/Erioldoesdesign/erioldoesdesign.github.io/blob/main/images/Zine%20version%202.png) and also [PDF form.](https://github.com/Erioldoesdesign/erioldoesdesign.github.io/blob/main/images/CV-2027.pdf)
 
 <br><br>
 
