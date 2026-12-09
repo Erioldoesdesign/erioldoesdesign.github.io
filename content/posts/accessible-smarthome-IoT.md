@@ -7,7 +7,6 @@ keywords: ["Developer tools", "UI", "UX", "User Research", "IoT"]
 draft: false
 tags: ["UI", "UX", "Usability testing", "OSS", "IoT", "User Research", "Developer tools"]
 summary: Ensuring that electronics and coding proficient interfaces intended for beginner users are accessible, usable and approachable to new users with ESPHome.
-cover: "main/images/OD-6.png"
 ---
 
 ## Project Overview: ESP's, New Builders and how to transition a code-editor tool Interface to a dual code and Graphical UI builder

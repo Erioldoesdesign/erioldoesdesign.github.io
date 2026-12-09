@@ -34,6 +34,13 @@ This intro was [originally written](https://superbloom.design/learning/blog/why-
 
 <br>
 
+![The second of a website hero image using one of the new visual design treatments](https://github.com/Erioldoesdesign/erioldoesdesign.github.io/blob/main/images/secure-messaging-gender-8.png?raw=true "The second of a website hero image using one of the new visual design treatments")
+
+*Above: The second of a website hero image using one of the new visual design treatments*
+
+<br>
+
+
 ![Artefact from one workshop with marginalised identities/gender users](https://github.com/Erioldoesdesign/erioldoesdesign.github.io/blob/main/images/secure-messaging-gender-1.png?raw=true "Artefact from one workshop with marginalised identities/gender users")
 
 *Above: Artefact from one workshop with marginalised identities/gender users*
@@ -169,8 +176,4 @@ The second success was how we honoured and represented the creativity of the use
 
 <br>
 
-![The second of a website hero image using one of the new visual design treatments](https://github.com/Erioldoesdesign/erioldoesdesign.github.io/blob/main/images/secure-messaging-gender-8.png?raw=true "The second of a website hero image using one of the new visual design treatments")
 
-*Above: The second of a website hero image using one of the new visual design treatments*
-
-<br>
