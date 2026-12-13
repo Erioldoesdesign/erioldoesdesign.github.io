@@ -16,7 +16,7 @@ draft = false
 
 #### Where I've worked
 
-I currently contract for [Convocation Research + Design (CoRD)](https://convocation.design/) part-time while I look for my next permemnant role. At Convocation Research + Design I work on a mixture of UX, User Research, Usability and User Interface projects focused on Internet Freedom and Open, Sovereign technology.
+I currently contract for [Convocation Research + Design (CoRD)](https://convocation.design/) part-time while I look for my next permanent role. At Convocation Research + Design I work on a mixture of UX, User Research, Usability and User Interface projects focused on Internet Freedom and Open, Sovereign technology.
 
 I was previously...
 - Product Designer working on [ESPHome](https://esphome.io/) and [Music Assistant](https://www.music-assistant.io/) at [The Open Home Foundation](https://www.openhomefoundation.org/). 
@@ -24,13 +24,13 @@ I was previously...
 - Head of design at the [Open Food Network](https://openfoodnetwork.org/), 
 - Head of Design at [Ushahidi](https://www.ushahidi.com/) 
 
-Before then I worked across mobile apps, ecommerce platforms, web services/platforms and freelance since 2008.
+Before then I worked across mobile apps, e-commerce platforms, web services/platforms and freelance since 2008.
 
 You can take a look at my Resume here in [(quick) Zine form](https://github.com/Erioldoesdesign/erioldoesdesign.github.io/blob/main/images/Zine%20version%202.png) and also [PDF form.](https://github.com/Erioldoesdesign/erioldoesdesign.github.io/blob/main/images/CV-2027.pdf)
 
 <br><br>
 
-#### Open Source Maintainance
+#### Open Source Maintenance
 
 I've been involved in various Open Source projects and initiatives since 2018. Mostly paid roles, many volunteer contributions and some in the spaces inbetween paid and unpaid.
 
@@ -56,11 +56,11 @@ My PhD thesis was centred on how Designers contribute to Humanitarian and Human 
 
 #### My Career story
 
-For the more narratively inclined, I discovered a love for Free and Libre Open Source Software (FLOSS, FOSS or OSS) after being introduced to the concept a couple of times in my early career and then found my place in OSS when i joined Ushahidi and was welcomed into communities like [Mozilla's Open Leaders](https://www.mozillafoundation.org/en/initiatives/mozilla-open-leaders/), [Sustain OSS](https://sustainoss.org/) and [Open Source Design](http://opensourcedesign.net/). I started contributing as a Designer to OSS projects actiely and advocating for design as an essential part of the critical infrastructural sustainability of OSS with the hypothesis being:
+For the more narratively inclined, I discovered a love for Free and Libre Open Source Software (FLOSS, FOSS or OSS) after being introduced to the concept a couple of times in my early career and then found my place in OSS when i joined Ushahidi and was welcomed into communities like [Mozilla's Open Leaders](https://www.mozillafoundation.org/en/initiatives/mozilla-open-leaders/), [Sustain OSS](https://sustainoss.org/) and [Open Source Design](http://opensourcedesign.net/). I started contributing as a Designer to OSS projects actively and advocating for design as an essential part of the critical infrastructural sustainability of OSS with the hypothesis being:
 
 **"If your open source software isn't usable and understandable by average, everyday people then adoption of OSS and the power to collaborate on OSS will continue to consolidate with people that have the time and privilage to learn and use technical skills"**
 
-OSS should be accessible and usable to anyone *who wants* to start with or move over to open source, espeically when it's foundational to both the free and open internet and the future as it pertains to soverign technology for populations.
+OSS should be accessible and usable to anyone *who wants* to start with or move over to open source, especially when it's foundational to both the free and open internet and the future as it pertains to sovereign technology for populations.
 
 I'm fortunate enough to travel to Open Source and Design conferences worldwide to speak about how design and designers can be integrated into OSS. [See my Youtube playlist of conference talks](https://www.youtube.com/playlist?list=PLwz4EueITgvmJzrNWbGkAMeDVLlOWQuch) here and drop me an email to have me speak, lecture or run a workshop at your conference or event [erioldoesdesign@gmail.com](mailto:erioldoesdesign@gmail.com)
 
@@ -68,7 +68,7 @@ I'm fortunate enough to travel to Open Source and Design conferences worldwide t
 
 #### Socials
 
-You can find me online as **@erioldoesdesign** on various social media and networking sites, primarily [bluesky](https://bsky.app/profile/erioldoesdesign.bsky.social) and the [Mastodon Hacyderm Instance](https://hachyderm.io/@erioldoesdesign). I sometimes stream work and OSS contributions over on [twitch](https://www.twitch.tv/erioldoesdesign) and upload the videos over on [Youtube](https://www.youtube.com/@erioldoesdesign1326). If you want to see [videos of me speaking at conference here's where to find those](https://www.youtube.com/playlist?list=PLwz4EueITgvmJzrNWbGkAMeDVLlOWQuch)
+You can find me online as **@erioldoesdesign** on various social media and networking sites, primarily [Bluesky](https://bsky.app/profile/erioldoesdesign.bsky.social) and the [Mastodon Hachyderm Instance](https://hachyderm.io/@erioldoesdesign). I sometimes stream work and OSS contributions over on [twitch](https://www.twitch.tv/erioldoesdesign) and upload the videos over on [Youtube](https://www.youtube.com/@erioldoesdesign1326). If you want to see [videos of me speaking at conference here's where to find those](https://www.youtube.com/playlist?list=PLwz4EueITgvmJzrNWbGkAMeDVLlOWQuch)
 
 **Check out my interview with Canonical about OSS + Design here**
 
